@@ -1,0 +1,10 @@
+# Sample level (first line: rows columns)
+6 12
+EXIT A RIGHT
+EXIT B LEFT
+..ff..jj....
+kk..l.m..n.o
+AA.pl.m..n.o
+...p.sm...BB
+.rr..s..tt..
+......uu....
